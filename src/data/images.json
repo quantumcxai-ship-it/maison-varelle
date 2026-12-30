@@ -1,0 +1,936 @@
+{
+ "hero-dusk": {
+  "w": 2930,
+  "h": 1698,
+  "widths": [
+   1400,
+   2000,
+   2930
+  ],
+  "alt": "Sandstone pavilion with three cusped arches, lamplit at dusk and mirrored in a still pool",
+  "color": "#4e413a",
+  "credit": {
+   "title": "Courtyard of man Singh palace. - panoramio",
+   "by": "pradeep kumar chatte…",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_man_Singh_palace._-_panoramio.jpg"
+  }
+ },
+ "hero-lit": {
+  "w": 2930,
+  "h": 1698,
+  "widths": [
+   1400,
+   2000
+  ],
+  "alt": "",
+  "color": "#655650",
+  "credit": {
+   "title": "Courtyard of man Singh palace. - panoramio",
+   "by": "pradeep kumar chatte…",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_man_Singh_palace._-_panoramio.jpg"
+  }
+ },
+ "hero-dusk-tall": {
+  "w": 997,
+  "h": 1698,
+  "widths": [
+   640,
+   997
+  ],
+  "alt": "Sandstone pavilion with three cusped arches, lamplit at dusk and mirrored in a still pool",
+  "color": "#79604c",
+  "credit": {
+   "title": "Courtyard of man Singh palace. - panoramio",
+   "by": "pradeep kumar chatte…",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_man_Singh_palace._-_panoramio.jpg"
+  }
+ },
+ "arcade": {
+  "w": 1920,
+  "h": 2833,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Mirror-inlaid passage opening through an arch towards a lattice window",
+  "color": "#877762",
+  "credit": {
+   "title": "PXL 20260305 040302328.MP Sheesh Mahal, Amber Fort JAIGARH FORT, Devisinghpura, Amer, Jaipur, Rajasthan 302028 05",
+   "by": "Sourabh.biswas003",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PXL_20260305_040302328.MP_Sheesh_Mahal,_Amber_Fort_JAIGARH_FORT,_Devisinghpura,_Amer,_Jaipur,_Rajasthan_302028_05.jpg"
+  }
+ },
+ "enfilade": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "A cusped arch framing a second arch and a bright lattice window beyond",
+  "color": "#90795c",
+  "credit": {
+   "title": "Sheesh Mahal, Amer Fort, India",
+   "by": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sheesh_Mahal,_Amer_Fort,_India.jpg"
+  }
+ },
+ "lanterns": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Three pierced iron lanterns hanging between carved stone columns",
+  "color": "#705a45",
+  "credit": {
+   "title": "Jodhpur, India, Umaid Bhawan Palace",
+   "by": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jodhpur,_India,_Umaid_Bhawan_Palace.jpg"
+  }
+ },
+ "corridor": {
+  "w": 1920,
+  "h": 2963,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Long sandstone colonnade with pale marble floor panels",
+  "color": "#876e4d",
+  "credit": {
+   "title": "Columns, Umaid Bhawan, Jodhpur, Rajasthan, India",
+   "by": "Yann (talk)",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Columns,_Umaid_Bhawan,_Jodhpur,_Rajasthan,_India.jpg"
+  }
+ },
+ "pool-hall": {
+  "w": 1920,
+  "h": 1226,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Indoor pool reflecting lamplit alcoves and a painted wall",
+  "color": "#78795b",
+  "credit": {
+   "title": "Indoor swimming pool at Umaid Bhawan Palace, Jodhpur",
+   "by": "Colin Rose from Montreal, Canada",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Indoor_swimming_pool_at_Umaid_Bhawan_Palace,_Jodhpur.jpg"
+  }
+ },
+ "vault": {
+  "w": 1920,
+  "h": 971,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Uplit sandstone vault with latticed openings",
+  "color": "#734b23",
+  "credit": {
+   "title": "Museum room of Umaid Bhawan Palace (30695049287)",
+   "by": "Dinesh Valke from Thane, India",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Museum_room_of_Umaid_Bhawan_Palace_(30695049287).jpg"
+  }
+ },
+ "stair": {
+  "w": 1920,
+  "h": 2880,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Carved stone stair rising against a rose plaster wall",
+  "color": "#9c5f48",
+  "credit": {
+   "title": "Attractive Dulmera interior of the Junagarh Fort",
+   "by": "Sharvarism",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Attractive_Dulmera_interior_of_the_Junagarh_Fort.jpg"
+  }
+ },
+ "ridge": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Lone walker on a pale path along a scrub-covered ridge in morning haze",
+  "color": "#95856e",
+  "credit": {
+   "title": "Rajasthan, India (Unsplash)",
+   "by": "Gianpaolo La Paglia gianpaololapaglia",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Rajasthan,_India_(Unsplash).jpg"
+  }
+ },
+ "jetty": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Filigree iron pavilions on a jetty with tables, silhouetted against bright water",
+  "color": "#6d644f",
+  "credit": {
+   "title": "Udaipur, India, Sunset on Lake Pichola",
+   "by": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udaipur,_India,_Sunset_on_Lake_Pichola.jpg"
+  }
+ },
+ "lake": {
+  "w": 1920,
+  "h": 1275,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Canopied boat on a lake at sunset with layered hills behind",
+  "color": "#a7834b",
+  "credit": {
+   "title": "Pichola See",
+   "by": "Aiwok",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pichola_See.JPG"
+  }
+ },
+ "dining": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "High white dining room with round tables laid for dinner",
+  "color": "#a19381",
+  "credit": {
+   "title": "Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "dining-detail": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Table laid with glassware and linen beneath an arched opening",
+  "color": "#b3a896",
+  "credit": {
+   "title": "Restaurant table at Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Restaurant_table_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "bar": {
+  "w": 1689,
+  "h": 1176,
+  "widths": [
+   640,
+   1100,
+   1689
+  ],
+  "alt": "Dark timber bar with lamplit shelves of bottles",
+  "color": "#3b1f0e",
+  "credit": {
+   "title": "The walled off hotel interior bar",
+   "by": "Alexey Goral",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_walled_off_hotel_interior_bar.jpg"
+  }
+ },
+ "chai": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Hand holding a clay cup of spiced tea",
+  "color": "#663f22",
+  "credit": {
+   "title": "A bengali intricacy",
+   "by": "Muntaha Maryum",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_bengali_intricacy.jpg"
+  }
+ },
+ "anise": {
+  "w": 1920,
+  "h": 1275,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Star anise resting on cinnamon bark",
+  "color": "#be9a77",
+  "credit": {
+   "title": "Star anise",
+   "by": "Retro Lenses",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Star_anise.jpg"
+  }
+ },
+ "sitar": {
+  "w": 1690,
+  "h": 1145,
+  "widths": [
+   640,
+   1100,
+   1690
+  ],
+  "alt": "Musician playing a sitar in low warm light",
+  "color": "#412616",
+  "credit": {
+   "title": "Xavi Ganjam Sitar Experience",
+   "by": "Producito",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Xavi_Ganjam_Sitar_Experience.jpg"
+  }
+ },
+ "carving": {
+  "w": 1920,
+  "h": 2900,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Hand carving a floral pattern into a wooden printing block",
+  "color": "#8a644d",
+  "credit": {
+   "title": "Carving of a wooden block",
+   "by": "Ketayun, Katz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Carving_of_a_wooden_block.jpg"
+  }
+ },
+ "printing": {
+  "w": 1536,
+  "h": 890,
+  "widths": [
+   640,
+   1100,
+   1536
+  ],
+  "alt": "Hands pressing a carved block onto a length of cloth",
+  "color": "#9b8367",
+  "credit": {
+   "title": "Anokhi Hand Block",
+   "by": "Ketayun, Katz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anokhi_Hand_Block.jpg"
+  }
+ },
+ "blocks": {
+  "w": 1920,
+  "h": 1080,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Carved wooden printing blocks in floral and leaf shapes",
+  "color": "#6d6557",
+  "credit": {
+   "title": "Blocks used for the block printing of clothes ,rajasthani print ,Jaipur",
+   "by": "Swapnil.Karambelkar",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blocks_used_for_the_block_printing_of_clothes_,rajasthani_print_,Jaipur.jpg"
+  }
+ },
+ "court-tables": {
+  "w": 1920,
+  "h": 1146,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Tables set out in an arcaded courtyard after dark",
+  "color": "#714f38",
+  "credit": {
+   "title": "Samode Palace's inner courtyard by night - panoramio",
+   "by": "Walter Schärer",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Samode_Palace%27s_inner_courtyard_by_night_-_panoramio.jpg"
+  }
+ },
+ "royal-bed": {
+  "w": 1920,
+  "h": 1273,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Canopied bed behind marble columns and scalloped arches",
+  "color": "#7d6045",
+  "credit": {
+   "title": "Canopy bed in Samode Palace Hotel suite - panoramio",
+   "by": "Walter Schärer",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Canopy_bed_in_Samode_Palace_Hotel_suite_-_panoramio.jpg"
+  }
+ },
+ "court": {
+  "w": 1920,
+  "h": 1216,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Courtyard from above with palms, water channel and arcaded walls",
+  "color": "#7f715a",
+  "credit": {
+   "title": "Courtyard of Samode Haveli, Jaipur",
+   "by": "Richard Moross from London",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Samode_Haveli,_Jaipur.jpg"
+  }
+ },
+ "garden": {
+  "w": 1920,
+  "h": 1296,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Formal garden with clipped hedges below a domed sandstone wing",
+  "color": "#605b48",
+  "credit": {
+   "title": "India - Jaipur - 022 - inner courtyard of the Amber fort during monsoon (1036338121)",
+   "by": "McKay Savage from London, UK",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:India_-_Jaipur_-_022_-_inner_courtyard_of_the_Amber_fort_during_monsoon_(1036338121).jpg"
+  }
+ },
+ "jharokha": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Projecting balconies carved in golden sandstone",
+  "color": "#6f563d",
+  "credit": {
+   "title": "Jaisalmer-Patwon Ki Haveli-08-2018-gje",
+   "by": "Gerd Eichmann",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jaisalmer-Patwon_Ki_Haveli-08-2018-gje.jpg"
+  }
+ },
+ "balcony": {
+  "w": 1920,
+  "h": 1257,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Arched stone balcony with pierced screens in raking light",
+  "color": "#624b33",
+  "credit": {
+   "title": "Patwa Haveli, Jaisalmer, India",
+   "by": "Clément Bardot",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Patwa_Haveli,_Jaisalmer,_India.jpg"
+  }
+ },
+ "mirrorwork": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Star-patterned mirror inlay set in carved plaster",
+  "color": "#5f5345",
+  "credit": {
+   "title": "Sheesh Mahal of Amber Fort, India DSC01310 (16100198224)",
+   "by": "Jan Bockaert",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sheesh_Mahal_of_Amber_Fort,_India_DSC01310_(16100198224).jpg"
+  }
+ },
+ "inlay": {
+  "w": 1920,
+  "h": 2463,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Plaster panel with a flowering vase in mirror inlay inside a cusped frame",
+  "color": "#93826b",
+  "credit": {
+   "title": "Amber Fort, Jaipur, 20191219 1032 9565",
+   "by": "Jakub Hałun",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amber_Fort,_Jaipur,_20191219_1032_9565.jpg"
+  }
+ },
+ "candle": {
+  "w": 1920,
+  "h": 1277,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Candle and wine glass on a dark table",
+  "color": "#28180c",
+  "credit": {
+   "title": "Days End - Flickr - frielp",
+   "by": "frielp",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Days_End_-_Flickr_-_frielp.jpg"
+  }
+ },
+ "diyas": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Row of clay oil lamps burning in the dark",
+  "color": "#593019",
+  "credit": {
+   "title": "Diya, Indian oil lamp, Diwali Diya in the village",
+   "by": "Pritam Sonone",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://wordpress.org/photos/photo/757662e5f4/"
+  }
+ },
+ "marigold": {
+  "w": 1844,
+  "h": 1288,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Oil lamp beside marigold garlands",
+  "color": "#4f2d1b",
+  "credit": {
+   "title": "A captivating photo of a lit oil lamp (diya) casting a warm yellow flame, surrounded by vibrant flowers, creating a serene and enchanting scene during the festival",
+   "by": "Makarand Mane",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://wordpress.org/photos/photo/84065c0cb5/"
+  }
+ },
+ "plunge-pool": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Private pool beside a white pavilion with two loungers",
+  "color": "#777366",
+  "credit": {
+   "title": "Swimming pool of Khan Pool Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Swimming_pool_of_Khan_Pool_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "pool": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Long dark pool facing a pavilion shaded by old trees",
+  "color": "#756d58",
+  "credit": {
+   "title": "Swimming pool and terrasse of Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Swimming_pool_and_terrasse_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "water-pavilion": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Arched stone pavilion standing in a lake, reflected in still water",
+  "color": "#ac9b87",
+  "credit": {
+   "title": "Jaipur, India (Unsplash)",
+   "by": "Bhushan Sadani bhushan07",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Jaipur,_India_(Unsplash).jpg"
+  }
+ },
+ "bath": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Vaulted white bath house with a long still pool",
+  "color": "#867f70",
+  "credit": {
+   "title": "Indoor pool of spa with open door at Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Indoor_pool_of_spa_with_open_door_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "hammam": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Plastered bathing room opening through an arch to a pool",
+  "color": "#967457",
+  "credit": {
+   "title": "Indoor pool and shower of spa at Amantaka luxury Resort & Hotel in Luang Prabang Laos front view",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Indoor_pool_and_shower_of_spa_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos_front_view.jpg"
+  }
+ },
+ "treatment": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Quiet treatment room with two linen-covered beds and timber shutters",
+  "color": "#836449",
+  "credit": {
+   "title": "Spa massage parlor in Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spa_massage_parlor_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "salon": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Tall lamplit salon with cream sofas and a long timber table",
+  "color": "#a58364",
+  "credit": {
+   "title": "Reception lounge at Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Reception_lounge_at_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "library": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Library with timber bookcases, chandelier and tall steel windows",
+  "color": "#8e6e50",
+  "credit": {
+   "title": "Interior of the library at Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_library_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "entrance": {
+  "w": 1920,
+  "h": 1212,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Lamplit entrance hall seen through columns at blue hour",
+  "color": "#635547",
+  "credit": {
+   "title": "Entrance lobby of Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "bed-court": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Four-poster bed with white drapes beside tall shuttered doors",
+  "color": "#8c7967",
+  "credit": {
+   "title": "Canopy bed of Khan Pool Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Canopy_bed_of_Khan_Pool_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "bed-heritage": {
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Four-poster bed centred in a high white room with arched openings",
+  "color": "#a5886e",
+  "credit": {
+   "title": "Canopy bed of Amantaka Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Canopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "bed-garden": {
+  "w": 1920,
+  "h": 1536,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Draped four-poster bed in warm lamplight",
+  "color": "#a18b72",
+  "credit": {
+   "title": "Canopy bed of Amantaka Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos 5x4",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Canopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos_5x4.jpg"
+  }
+ },
+ "dressing": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Dressing room with timber wardrobes framing the bedroom beyond",
+  "color": "#a07453",
+  "credit": {
+   "title": "Canopy bed and wardrobes in Khan Pool Suite at Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Canopy_bed_and_wardrobes_in_Khan_Pool_Suite_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "daybed": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Sitting area with linen daybed, writing chair and tall windows",
+  "color": "#93826e",
+  "credit": {
+   "title": "Lobby lounge of Amantaka Suite Amantaka luxury Resort & Hotel Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lobby_lounge_of_Amantaka_Suite_Amantaka_luxury_Resort_%26_Hotel_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "vanity": {
+  "w": 1920,
+  "h": 1920,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Timber washstand between tall wardrobes with a mirror and wall lamps",
+  "color": "#966d4e",
+  "credit": {
+   "title": "Infinity mirror, hand-washing sink and wardrobes in the spa of Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Infinity_mirror,_hand-washing_sink_and_wardrobes_in_the_spa_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "twin-vanity": {
+  "w": 1920,
+  "h": 1283,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Double vanity in polished timber with framed mirrors",
+  "color": "#947a66",
+  "credit": {
+   "title": "Hand-washing sinks of Amantaka Suite Amantaka luxury Resort & Hotel Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hand-washing_sinks_of_Amantaka_Suite_Amantaka_luxury_Resort_%26_Hotel_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "verandah": {
+  "w": 1920,
+  "h": 1469,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Shaded verandah with small marble tables and green shuttered doors",
+  "color": "#887b65",
+  "credit": {
+   "title": "Row of round tables and doors in restaurant of Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Row_of_round_tables_and_doors_in_restaurant_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "sitting": {
+  "w": 1920,
+  "h": 1371,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "Symmetrical sitting room with cane armchairs and framed photographs",
+  "color": "#ac8965",
+  "credit": {
+   "title": "Lounge at Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lounge_at_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg"
+  }
+ },
+ "pavilion": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1100,
+   1800
+  ],
+  "alt": "White garden pavilion with deep eaves in late sun",
+  "color": "#8a816d",
+  "credit": {
+   "title": "Library of Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+   "by": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Library_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+  }
+ }
+}

@@ -1,0 +1,87 @@
+/*
+ * Motion: one character throughout. Slow landings, no bounce, light rather than force.
+ * --ease lands everything. Quick .35s for touch, standard 1.2s for text, slow 1.6s for headings.
+ * Text arrives in --lamp, the colour of lantern light, and cools to its own colour.
+ */
+@property --lit { syntax: '<percentage>'; inherits: false; initial-value: 130%; }
+@property --gx { syntax: '<percentage>'; inherits: true; initial-value: 50%; }
+@property --gy { syntax: '<percentage>'; inherits: true; initial-value: 44%; }
+
+#root { --lamp: #E08A3C; }
+.w, .w > i { display: inline-block; font-style: normal; } .ln { display: block; }
+
+[data-in=wait]:not([data-kind=say]) { opacity: 0 !important; }
+[data-in=wait][data-kind=say] .w > i { visibility: hidden; }
+[data-in=wait][data-kind=hold] * { animation: none !important; }
+[data-kind=say]:not([data-in=done]) .w, .hero h1 .w { clip-path: inset(-.12em -.12em -.2em); }
+[data-in=go][data-kind=say] .w > i { transform-origin: 0 100%; animation: word 1.6s cubic-bezier(.16, .9, .24, 1) calc(var(--d, 0ms) + var(--i) * var(--s)) both; }
+[data-in=go][data-kind=lit] { -webkit-mask-image: linear-gradient(104deg, #000 calc(var(--lit) - 34%), transparent var(--lit)); mask-image: linear-gradient(104deg, #000 calc(var(--lit) - 34%), transparent var(--lit)); animation: lit 1.9s cubic-bezier(.3, .1, .2, 1) var(--d, 0ms) both; }
+[data-in=go][data-kind=row] { animation: row 1.3s var(--ease) var(--d, 0ms) both; }
+[data-in=go][data-kind=rise] { animation: arrive 1.2s var(--ease) var(--d, 0ms) both; }
+@keyframes word { from { transform: translateY(135%) rotate(11deg); color: var(--lamp); } 45% { color: var(--lamp); } }
+@keyframes lit { from { --lit: 0%; translate: 0 44px; color: var(--lamp); } 40% { color: var(--lamp); } to { --lit: 134%; } }
+@keyframes arrive { from { opacity: 0; translate: 0 56px; filter: blur(7px); } }
+/* Anything that can be pressed opens out where it stands, so a quick click never misses it. */
+[data-in=go][data-kind=rise]:is(a, button, form, .btn, .glass, :has(a, button)) { animation-name: bloom; } [data-in=go].field { animation-name: draw; }
+@keyframes bloom { from { opacity: 0; translate: 0 12px; scale: .86; filter: blur(7px); } }
+@keyframes draw { from { clip-path: inset(-6px 100% -6px -6px); } to { clip-path: inset(-6px); } }
+@keyframes row { from { clip-path: inset(-6px 100% -6px -6px); translate: 0 26px; } to { clip-path: inset(-6px); } }
+@keyframes lift { from { opacity: 0; translate: 0 20px; } }
+
+/* The first headline runs from the HTML that arrives before the script, and carries on from there. */
+.hero h1 .w > i { transform-origin: 0 100%; animation: word 1.7s cubic-bezier(.16, .9, .24, 1) calc(.35s + var(--i) * 110ms - var(--said, 0ms)) both; }
+.hero-row > .btn { animation: lift 1s var(--ease) calc(1.15s - var(--said, 0ms)) both; }
+
+/* Page changes */
+.curtain { position: fixed; inset: 0; z-index: 40; display: flex; pointer-events: none; }
+.curtain i { flex: 1; margin-right: -1px; background: var(--espresso); transform-origin: 50% 0; animation: slat .8s cubic-bezier(.5, 0, .1, 1) calc(var(--i) * 32ms) both; }
+@keyframes slat { to { transform: scaleY(0); } }
+
+/* Header: a line drawn under the word, and menus that fill in order */
+.desktop-nav li > * { position: relative; }
+.desktop-nav li > ::after { content: ''; position: absolute; left: 0; right: 0; top: calc(50% + 15px); height: 1px; background: currentColor; transform: scaleX(0); transform-origin: 100% 50%; transition: transform .55s var(--ease); }
+.desktop-nav li > :is(:hover, [aria-expanded=true], .is-current, .active)::after { transform: none; transform-origin: 0 50%; }
+.desktop-nav :is(.is-current, a.active) { text-decoration: none; }
+.dd.open .panel[data-state=active] a, .sheet.open a { animation: lift .6s var(--ease) calc(60ms + var(--n, 0) * 45ms) backwards; }
+:is(.panel, .p-list, .sheet, .sheet div) > :nth-child(2) { --n: 1; } :is(.panel, .p-list, .sheet, .sheet div) > :nth-child(3) { --n: 2; } :is(.panel, .p-list, .sheet, .sheet div) > :nth-child(4) { --n: 3; }
+:is(.panel, .p-list, .sheet) > :nth-child(5) { --n: 4; } :is(.panel, .sheet) > :nth-child(6) { --n: 5; } :is(.panel, .sheet) > :nth-child(7) { --n: 6; } .sheet > :nth-child(8) { --n: 7; }
+
+/* Buttons: the arrow leaves and returns, and lamplight passes across */
+.btn { position: relative; overflow: hidden; }
+.btn::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgb(255 250 238 / .38) 50%, transparent 70%); transform: translateX(-110%); pointer-events: none; }
+:is(a, button):hover > .arrow { animation: pass .65s var(--ease); } @keyframes pass { 38% { transform: translateX(16px); opacity: 0; } 39% { transform: translateX(-16px); opacity: 0; } }
+.tour-back:hover > .arrow { animation: none; }
+@media (hover: hover) { .btn:not(:disabled):hover::after { transform: translateX(110%); transition: transform .9s var(--ease); } }
+
+/* Tour: each card fills from the top */
+.tour-ui > [data-in] { animation-name: none; } .tour-ui > [data-in=go] { animation: lift .9s var(--ease) both; }
+.tour-ui .glass-swap { animation: none; }
+.tour-ui :is(.glass-swap, .glass, .summary-card > div:first-child, .ask, .room-pill) > :not(.glass-swap, .glass-close, .ways) { animation: lift .7s var(--ease) calc(var(--n, 0) * 55ms) backwards; }
+.tour-ui :is(.glass-swap, .glass, .summary-card > div, .ask, .room-pill, dl) > :nth-child(2) { --n: 1; } .tour-ui :is(.glass-swap, .glass, .summary-card > div, dl) > :nth-child(3) { --n: 2; } .tour-ui :is(.glass-swap, .glass, .summary-card > div, dl) > :nth-child(4) { --n: 3; } .tour-ui .glass > :nth-child(5) { --n: 4; } .tour-ui .glass > :nth-child(6) { --n: 5; }
+.tour-ui dl > div { animation: row .8s var(--ease) calc(.14s + var(--n, 0) * 60ms) backwards; }
+.is-ready .mark:nth-of-type(2) { transition-delay: .12s; } .is-ready .mark:nth-of-type(3) { transition-delay: .24s; } .is-ready .mark:nth-of-type(4) { transition-delay: .36s; }
+
+/* Dining cards: names rise as each card settles */
+.why:not(.is-still) .why-card > span { overflow: clip; overflow-clip-margin: 2px; } .why:not(.is-still) .why-card :is(strong, em) { transform: translateY(calc((1 - var(--settle, 1)) * 130%)); }
+
+.error, .lightbox figcaption span { animation: rise .5s var(--ease); }
+.lightbox[open] figure img { animation: enlarge .8s var(--ease); } @keyframes enlarge { from { opacity: 0; scale: .97; } }
+
+/* Closing band: the lantern again. It breathes on its own and follows a mouse. */
+.band::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(circle clamp(220px, 30vw, 520px) at var(--gx) var(--gy), rgb(255 176 96 / .3), rgb(255 150 80 / .1) 48%, transparent 74%); mix-blend-mode: screen; animation: breathe 7s ease-in-out infinite alternate; transition: --gx 1.1s var(--ease), --gy 1.1s var(--ease); }
+@keyframes breathe { from { opacity: .7; } }
+.is-paused :is(.band::before, .hotspot > i, .pin > i) { animation-play-state: paused; } .is-paused .band::before, .is-paused .hotspot > i, .is-paused .pin > i { animation: none; }
+
+/* Photographs sit a little behind their frames and slide as the page moves. Scroll drives it, so it stops when you stop. */
+.photo-frame, .band, .footer-photo, .room-next, .page-hero { overflow: clip; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .photo-frame img, .band > img, .footer-photo img, .room-next img { scale: 1.1; animation: drift linear both; animation-timeline: view(); }
+    .summary-card .photo-frame img { scale: none; animation: none; }
+    @keyframes drift { from { translate: 0 -4%; } to { translate: 0 4%; } }
+    .page-hero .slat-photo { animation: sink linear both; animation-timeline: view(); animation-range: exit 0% exit 100%; } @keyframes sink { to { translate: 0 22%; } }
+    .page-hero > div { animation: leave linear both; animation-timeline: view(); animation-range: exit 30% exit 100%; } @keyframes leave { to { opacity: 0; translate: 0 -40px; } }
+  }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-delay: 0s !important; } .btn::after, .band::before { display: none; } }
+@media print { [data-in], [data-in] * { opacity: 1 !important; visibility: visible !important; } .curtain { display: none; } }
